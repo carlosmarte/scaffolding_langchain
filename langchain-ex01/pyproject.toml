@@ -1,0 +1,25 @@
+[tool.poetry]
+name = "langchain-ex01"
+version = "0.1.0"
+description = "LangChain exploration with Elasticsearch and Postgres vector stores"
+authors = []
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+langchain = "*"
+langchain-community = "0.3.29"
+langchain-text-splitters = "0.3.11"
+langchain-elasticsearch = "0.3.2"
+langchain-postgres = "0.0.15"
+tiktoken = "0.10.0"
+unstructured = "0.18.1"
+elasticsearch = "8.19.0"
+pgvector = ">=0.2.5,<0.4"
+jq = "^1.8"
+langgraph = ">=0.3"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

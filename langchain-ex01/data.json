@@ -1,0 +1,16 @@
+{
+  "foods": [
+    { "name": "Broccoli",       "category": "vegetable" },
+    { "name": "Chicken Breast", "category": "meat" },
+    { "name": "Spinach",        "category": "vegetable" },
+    { "name": "Salmon",         "category": "fish" },
+    { "name": "Carrot",         "category": "vegetable" },
+    { "name": "Apple",          "category": "fruit" },
+    { "name": "Kale",           "category": "vegetable" },
+    { "name": "Beef Steak",     "category": "meat" },
+    { "name": "Bell Pepper",    "category": "vegetable" },
+    { "name": "Banana",         "category": "fruit" },
+    { "name": "Zucchini",       "category": "vegetable" },
+    { "name": "Pork Chop",      "category": "meat" }
+  ]
+}
